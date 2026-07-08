@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Design token — accent color. Change once here (and in tailwind.config.ts)
+   to re-theme every accent element across the site. */
+:root {
+  --accent: #12a66a;
+}
