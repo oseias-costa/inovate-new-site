@@ -1,9 +1,9 @@
 import { Stagger, StaggerItem } from "@/components/motion";
 
 const stats = [
-  { value: "+200", unit: "", label: "Empreendimentos assessorados" },
-  { value: "+20", unit: "mi m³", label: "Efluente tratado nos padrões" },
-  { value: "+1", unit: "mi m³", label: "Efluente reusado" },
+  { value: "+400", unit: "", label: "Empreendimentos assessorados" },
+  { value: "+40 Mi", unit: "m³", label: "Efluente tratado nos padrões" },
+  { value: "+2 Mi", unit: "m³", label: "Efluente reusado" },
   { value: "100", unit: "%", label: "Projetos sob medida" },
 ];
 

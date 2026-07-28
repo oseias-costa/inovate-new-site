@@ -6,12 +6,11 @@ export default function Hero() {
   return (
     <section className="relative overflow-hidden border-b border-[#EAF0F5] bg-[radial-gradient(1200px_520px_at_78%_-10%,rgba(18,166,107,0.14),transparent_60%),linear-gradient(180deg,#F4F8FB_0%,#ffffff_100%)]">
       <FadeIn className="relative mx-auto max-w-[1080px] px-7 pb-[60px] pt-[92px] text-center">
-        <span className="inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/10 px-3.5 py-[7px] text-[12.5px] font-bold uppercase tracking-[0.12em] text-accent-dark">
-          <span className="h-[7px] w-[7px] rounded-full bg-accent" />
+        <span className="inline-flex items-center gap-2 font-sora text-lg font-bold uppercase tracking-[0.14em] text-accent-dark">
           Consultoria ambiental para indústrias
         </span>
         <h1 className="mx-auto mt-[22px] max-w-[16ch] font-sora text-[clamp(38px,5.6vw,68px)] font-extrabold leading-[1.04] tracking-[-0.02em] text-navy">
-          +200 indústrias em conformidade ambiental. A sua pode ser a próxima.
+          +400 indústrias em conformidade ambiental. A sua pode ser a próxima.
         </h1>
         <p className="mx-auto mt-[22px] max-w-[56ch] text-pretty text-[clamp(16px,1.6vw,19px)] leading-[1.55] text-muted">
           Consultoria ambiental especializada em indústrias: garantimos
@@ -20,7 +19,9 @@ export default function Hero() {
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3.5">
           <a
-            href="#contato"
+            href="https://wa.me/5554991100819"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-[9px] rounded-xl bg-navy px-[30px] py-4 text-base font-bold text-white shadow-[0_12px_30px_-12px_rgba(0,38,75,0.55)] transition-transform hover:-translate-y-0.5"
           >
             {CTA}

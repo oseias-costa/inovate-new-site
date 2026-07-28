@@ -47,7 +47,9 @@ export default function Offer() {
               ))}
             </div>
             <a
-              href="#contato"
+              href="https://wa.me/5554991100819"
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-[26px] flex items-center justify-center gap-[9px] rounded-xl bg-navy px-6 py-[15px] text-[15.5px] font-bold text-white transition-transform hover:-translate-y-0.5"
             >
               {CTA} <span className="text-[17px]">→</span>

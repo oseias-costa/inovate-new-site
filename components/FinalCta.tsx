@@ -20,7 +20,9 @@ export default function FinalCta() {
           estratégica. Vamos conversar sobre o seu?
         </p>
         <a
-          href="#contato"
+          href="https://wa.me/5554991100819"
+          target="_blank"
+          rel="noopener noreferrer"
           className="mt-8 inline-flex items-center gap-2.5 rounded-xl bg-accent px-9 py-[18px] text-[17px] font-extrabold text-[#03231a] shadow-[0_18px_40px_-16px_rgba(18,166,107,0.6)] transition-transform hover:-translate-y-0.5"
         >
           {CTA} <span className="text-[19px]">→</span>

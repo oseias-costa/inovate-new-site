@@ -1,4 +1,6 @@
-const CTA = "Diagnóstico gratuito";
+import Link from "next/link";
+
+const CTA = "Área do cliente";
 
 export default function Header() {
   return (
@@ -28,8 +30,16 @@ export default function Header() {
           >
             Dúvidas
           </a>
+          <Link
+            href="/residuo-certo"
+            className="hidden text-[14.5px] font-semibold text-[#33475B] hover:text-navy sm:inline"
+          >
+            Resíduo certo
+          </Link>
           <a
-            href="#contato"
+            href="https://inovate.filequest.com.br/login"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-navy px-5 py-[11px] text-sm font-semibold text-white transition-opacity hover:opacity-90"
           >
             {CTA}

@@ -5,13 +5,13 @@ const bigStats = [
     label: "empreendimentos assessorados para garantia da legalidade ambiental",
   },
   {
-    value: "+20",
-    unit: "Mi m³",
+    value: "+20 Mi",
+    unit: "m³",
     label: "de efluente tratado e lançado dentro dos padrões",
   },
   {
-    value: "+1",
-    unit: "Mi m³",
+    value: "+1 Mi",
+    unit: " m³",
     label: "de efluente reusado na operação dos clientes",
   },
 ];

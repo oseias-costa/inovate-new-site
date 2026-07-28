@@ -11,6 +11,7 @@ import Objections from "@/components/Objections";
 import GuaranteeUrgency from "@/components/GuaranteeUrgency";
 import Faq from "@/components/Faq";
 import FinalCta from "@/components/FinalCta";
+import ResiduoCertoCta from "@/components/ResiduoCertoCta";
 import Footer from "@/components/Footer";
 import FloatingCta from "@/components/FloatingCta";
 
@@ -28,8 +29,9 @@ export default function Home() {
       <Offer />
       <Objections />
       <GuaranteeUrgency />
-      <Faq />
       <FinalCta />
+      <Faq />
+      <ResiduoCertoCta />
       <Footer />
       <FloatingCta />
     </main>
